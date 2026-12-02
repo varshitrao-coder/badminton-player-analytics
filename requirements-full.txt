@@ -1,0 +1,8 @@
+# Full pipeline: detection/tracking (Ultralytics) + pose (MMPose / RTMPose)
+-r requirements.txt
+ultralytics>=8.3
+lap>=0.5  # ByteTrack / BoT-SORT association
+# MMPose stack. Install PyTorch for your CUDA/CPU first (https://pytorch.org), then:
+#   pip install -U openmim && mim install mmengine "mmcv>=2.0.1,<2.2.0" "mmdet>=3.1.0" "mmpose>=1.1.0"
+# mmcv ships prebuilt wheels only for specific torch/CUDA/Python combinations; see the MMPose install guide.
+openmim>=0.3

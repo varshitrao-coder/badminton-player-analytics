@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Data, weights and outputs
+outputs/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.pt
+*.pth
+*.onnx
+*.engine
+*.npy
+corners*.json
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
