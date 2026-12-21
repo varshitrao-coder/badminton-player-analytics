@@ -125,7 +125,7 @@ labelled dataset (see *Limitations*).
 ## Quick start
 
 ```bash
-git clone <this repo> && cd badminton-player-analytics
+git clone https://github.com/varshitrao-coder/badminton-player-analytics.git && cd badminton-player-analytics
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt                         # core: metrics, report, tests
 python -m pytest -q
